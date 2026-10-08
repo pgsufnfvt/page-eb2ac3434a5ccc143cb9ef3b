@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "e057d8634dbb2d9c31ca41f4",
+  "owner": "pgsufnfvt",
+  "repo": "page-eb2ac3434a5ccc143cb9ef3b",
+  "title": "clash代理",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "eb2ac3434a5ccc143cb9ef3b",
+      "a": "clash代理",
+      "b": "",
+      "entity": "clash代理",
+      "brand": "clash代理",
+      "separator": "",
+      "path": "index.html",
+      "hash": "f18051b9778aa8c2c667d91fba4eeb7d21fa3f4a5fd8766ea0450255574e2c30",
+      "content": {
+        "keyword1": "clash代理",
+        "keyword2": "",
+        "primary_entity": "clash代理",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "clash代理提供高效的网络加速服务，支持机场订阅、客户端下载及流媒体解锁，享受稳定高速的网络体验，官方配置指南一键掌握。",
+          "AI_DESCRIPTION": "clash代理提供高效的网络加速服务，支持机场订阅、客户端下载及流媒体解锁，享受稳定高速的网络体验，官方配置指南一键掌握。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        body {\n            font-family: 'Helvetica Neue', Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f5f0e8;\n            color: #333;\n            line-height: 1.6;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        h1 {\n            color: #2e7d32;\n            text-align: center;\n            font-size: 2.5em;\n            margin-bottom: 30px;\n        }\n        h2 {\n            color: #2e7d32;\n            font-size: 1.8em;\n            margin: 40px 0 20px;\n        }\n        section {\n            margin-bottom: 50px;\n        }\n        p {\n            font-size: 1em;\n            margin-bottom: 15px;\n        }\n        ul {\n            list-style: none;\n            padding: 0;\n        }\n        li {\n            margin-bottom: 10px;\n            padding-left: 20px;\n            position: relative;\n        }\n        li:before {\n            content: \"✓\";\n            color: #2e7d32;\n            position: absolute;\n            left: 0;\n        }\n        .plan-card {\n            background-color: #fff;\n            border: 2px solid #2e7d32;\n            border-radius: 10px;\n            padding: 20px;\n            margin-bottom: 20px;\n            box-shadow: 0 4px 8px rgba(0,0,0,0.1);\n        }\n        .plan-card h3 {\n            color: #2e7d32;\n        }\n        .plan-card .price {\n            font-size: 1.5em;\n            color: #4a7c59;\n        }\n        .plan-card .annual {\n            font-size: 1em;\n            color: #666;\n        }\n        .faq {\n            background-color: #fff;\n            border-radius: 10px;\n            overflow: hidden;\n            margin-bottom: 15px;\n        }\n        .faq summary {\n            padding: 15px;\n            background-color: #f5f0e8;\n            font-weight: bold;\n            cursor: pointer;\n            list-style: none;\n        }\n        .faq summary::-webkit-details-marker {\n            display: none;\n        }\n        .faq .answer {\n            padding: 15px;\n            background-color: #f9f5f0;\n        }\n        @media (max-width: 768px) {\n            h1 {\n                font-size: 2em;\n            }\n            .plan-card {\n                flex-direction: column;\n            }\n        }\n    </style>\n\n\n    <main>\n        <h1>clash代理</h1>\n        <section>\n            <h2>品牌简介</h2>\n            <p>clash代理是一款专业的网络代理加速服务，提供安全稳定的节点池，帮助用户轻松突破地域限制，享受全球高速网络资源。</p>\n            <p>无论您是日常浏览，还是需要解锁流媒体平台，clash代理都能为您带来无缝体验。支持多种设备同时在线，满足家庭、企业多种需求。</p>\n        </section>\n        <section>\n            <h2>使用场景</h2>\n            <p>clash代理广泛应用于以下场景：</p>\n            <ul>\n                <li>家庭娱乐：解锁Netflix、YouTube、Disney+ 等流媒体内容</li>\n                <li>游戏加速：优化游戏线路，提升游戏体验</li>\n                <li>企业办公：支持多设备在线，提供稳定连接</li>\n                <li>跨境访问：轻松访问被屏蔽的网站和应用</li>\n                <li>远程办公：保障网络畅通无阻</li>\n            </ul>\n        </section>\n        <section>\n            <h2>会员计划</h2>\n            <div class=\"plan-card\">\n                <h3>基础版</h3>\n                <p class=\"price\">¥15/月</p>\n                <p class=\"annual\">按年付仅需 ¥150/年</p>\n                <ul>\n                    <li>每月 100GB 极速流量</li>\n                    <li>支持 3 台设备同时在线</li>\n                    <li>解锁基础流媒体</li>\n                    <li>普通线路节点池</li>\n                </ul>\n            </div>\n            <div class=\"plan-card\">\n                <h3>旗舰版 <span>(推荐)</span></h3>\n                <p class=\"price\">¥35/月</p>\n                <p class=\"annual\">按年付仅需 ¥350/年</p>\n                <ul>\n                    <li>每月 300GB 极速流量</li>\n                    <li>支持 5 台设备同时在线</li>\n                    <li>全节点原生流媒体解锁</li>\n                    <li>IPLC 专线游戏加速优化</li>\n                    <li>7x24 优先工单支持</li>\n                </ul>\n            </div>\n            <div class=\"plan-card\">\n                <h3>团队版</h3>\n                <p class=\"price\">¥85/月</p>\n                <p class=\"annual\">按年付仅需 ¥850/年</p>\n                <ul>\n                    <li>每月 1000GB 极速流量</li>\n                    <li>支持 20 台设备同时在线</li>\n                    <li>VIP 专属高带宽节点</li>\n                    <li>支持企业定制路由</li>\n                    <li>专属客户经理服务</li>\n                </ul>\n            </div>\n        </section>\n        <section>\n            <h2>配置流程</h2>\n            <p>以下是clash代理的简单配置流程：</p>\n            <ol>\n                <li>选择适合您的会员计划并完成支付</li>\n                <li>登录官网获取您的订阅链接</li>\n                <li>下载并安装兼容的客户端（如Clash for Windows、Clash Meta）</li>\n                <li>将订阅链接导入客户端</li>\n                <li>选择节点进行连接，享受加速服务</li>\n            </ol>\n            <p>详细操作请参考官方下载页面。</p>\n        </section>\n        <section>\n            <h2>常见问题</h2>\n            <details class=\"faq\">\n                <summary>什么是clash代理？</summary>\n                <div class=\"answer\">\n                    <p>clash代理是一种专业的网络代理加速服务，基于Clash协议，提供安全、高速的VPN和代理功能，帮助用户突破地域限制并提升网络速度。</p>\n                </div>\n            </details>\n            <details class=\"faq\">\n                <summary>支持哪些设备？</summary>\n                <div class=\"answer\">\n                    <p>clash代理支持Windows、macOS、iOS、Android等多种设备。您可以根据需求选择基础版或旗舰版计划，满足3-20台设备的在线需求。</p>\n                </div>\n            </details>\n            <details class=\"faq\">\n                <summary>如何获取订阅链接？</summary>\n                <div class=\"answer\">\n                    <p>登录您的账号后，在会员中心即可获取专属订阅链接。支持多种导入方式，方便配置。</p>\n                </div>\n            </details>\n            <details class=\"faq\">\n                <summary>节点质量如何？</summary>\n                <div class=\"answer\">\n                    <p>clash代理拥有优质节点池，提供IPLC专线优化，游戏加速、流媒体解锁表现稳定。基础版普通线路，旗舰版和团队版有专属高带宽节点。</p>\n                </div>\n            </details>\n            <details class=\"faq\">\n                <summary>售后服务如何？</summary>\n                <div class=\"answer\">\n                    <p>我们提供7x24在线支持，旗舰版和团队版用户可享受优先工单响应。技术问题随时在线咨询。</p>\n                </div>\n            </details>\n        </section>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n    <footer>\n        <p>© 2024 clash代理 官方服务 | <a href=\"#\">官网</a> | <a href=\"#\">客户端下载</a> | <a href=\"#\">友情链接</a></p>\n    </footer>\n\n",
+          "hash": "94fbd7ef520df225432de81a8e0c1d9fa97c839c8453cb8c61c6abe6c1b6bab3",
+          "seo": {
+            "title": "clash代理 | 高效VPN加速器 机场订阅与客户端下载",
+            "keywords": "clash代理, vpn加速器, 机场订阅, 客户端下载, 网络加速",
+            "description": "clash代理提供高效的网络加速服务，支持机场订阅、客户端下载及流媒体解锁，享受稳定高速的网络体验，官方配置指南一键掌握。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "asu0dy3.cn",
+    "host": "p-022d33bb33.asu0dy3.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "253575129bf6cd1126a38c1614d0d4ab73d13b97b593b09c7d2ed81a2245fa99",
+    "sitemap.xml": "e6fa81ee90a1b3a058620b152c72561283e5c4ad5d44fb23c751dd7f6e33c73c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e133139720b4c07773ed784be606235e3e12308cd7c7b386249117345844dba1",
+    "robots.txt": "dd802dcb50395d50f5c2e1c376525d7d8c8cbd6260e7761bf0eeef6183f1c1b5",
+    "bd51dd69b5ee3ed753e1c1c0095eacbd.txt": "f1aecc03cf481b940c8d9b6dde86237fa795ae285018a67c9f9bb1adc569a6d1"
+  },
+  "revision": "2e87f412d94d55dae8318bfd04bbe73c342780cadd6ed66aac24298abd6c3506"
+}
